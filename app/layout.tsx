@@ -17,6 +17,7 @@ const outfit = Outfit({
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anuncioia.vercel.app";
+const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -24,6 +25,9 @@ export const metadata: Metadata = {
   description:
     "Pare de perder horas por anúncio. Pack com 50 prompts + guia PDF para Mercado Livre e Shopee. Lista de espera com preço de lançamento R$ 47.",
   alternates: { canonical: "/" },
+  ...(googleVerification
+    ? { verification: { google: googleVerification } }
+    : {}),
   openGraph: {
     type: "website",
     url: siteUrl,
