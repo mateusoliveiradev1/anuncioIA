@@ -40,7 +40,7 @@ export function buildWaitlistMailto(email: string, mailtoBase: string): string {
 
 export const siteConfig = {
   name: "AnúncioIA",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://projeto01-flame.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://anuncioia.vercel.app",
   ctaMode: (process.env.NEXT_PUBLIC_CTA_MODE ?? "waitlist") as CtaMode,
   checkoutUrl: process.env.NEXT_PUBLIC_HOTMART_URL ?? "https://pay.hotmart.com/",
   waitlistMailto: process.env.NEXT_PUBLIC_WAITLIST_MAILTO ?? "contato@anuncioia.com.br",

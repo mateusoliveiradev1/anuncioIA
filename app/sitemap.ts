@@ -2,7 +2,7 @@ import { ALL_STATIC_PATHS } from "@/lib/paths";
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://projeto01-flame.vercel.app";
+  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anuncioia.vercel.app";
   const now = new Date();
 
   return [

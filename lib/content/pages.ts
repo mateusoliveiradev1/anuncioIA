@@ -215,7 +215,7 @@ export const privacyPage: PageContent = {
     {
       heading: "Escopo desta política",
       paragraphs: [
-        "Aplica-se ao site projeto01-flame.vercel.app (ou domínio oficial substituto), formulários de lista de espera, comunicações por e-mail e, quando aplicável, interação com a plataforma Hotmart na compra do pack.",
+        "Aplica-se ao site anuncioia.vercel.app (ou domínio oficial substituto), formulários de lista de espera, comunicações por e-mail e, quando aplicável, interação com a plataforma Hotmart na compra do pack.",
         "Esta política não substitui a política de privacidade da Hotmart, da Vercel ou de ferramentas de IA que você utilizar por conta própria.",
       ],
     },

@@ -16,7 +16,7 @@ const outfit = Outfit({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://projeto01-flame.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anuncioia.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
