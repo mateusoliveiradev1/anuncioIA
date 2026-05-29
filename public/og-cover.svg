@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F4F1EA"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#14141A"/>
+  <rect x="72" y="72" width="80" height="80" fill="#FFFFFF" stroke="#14141A" stroke-width="5"/>
+  <path d="M88 118 L104 82 L120 118" stroke="#14141A" stroke-width="5" fill="none" stroke-linejoin="miter"/>
+  <rect x="90" y="102" width="28" height="6" fill="#2D8A4E"/>
+  <text x="168" y="128" font-family="Georgia,serif" font-size="56" font-weight="700" fill="#14141A">Anúncio</text>
+  <text x="468" y="128" font-family="system-ui,sans-serif" font-size="56" font-weight="800" fill="#2D8A4E">IA</text>
+  <text x="72" y="210" font-family="system-ui,sans-serif" font-size="30" fill="#5A564E">50 prompts + guia PDF · Mercado Livre e Shopee</text>
+  <rect x="72" y="260" width="400" height="56" fill="#2D8A4E" stroke="#14141A" stroke-width="3"/>
+  <text x="272" y="296" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Lista de espera</text>
+  <rect x="72" y="340" width="1056" height="2" fill="#14141A"/>
+  <text x="72" y="380" font-family="system-ui,sans-serif" font-size="20" fill="#5A564E">Material educativo · Resultados variam</text>
+</svg>

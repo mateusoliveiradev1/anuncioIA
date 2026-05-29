@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+/* DESIGN.md — Libre Baskerville + Outfit, verde comércio, visual pesado */
+@theme {
+  --font-display: var(--font-libre), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-outfit), system-ui, sans-serif;
+
+  --color-ink: #f4f1ea;
+  --color-ink-2: #e8e4db;
+  --color-surface: #ffffff;
+  --color-surface-2: #ebe7de;
+  --color-heavy: #14141a;
+  --color-accent: #2d8a4e;
+  --color-accent-dim: #236b3d;
+  --color-warm: #8a6d3b;
+  --color-cream: #14141a;
+  --color-muted: #5a564e;
+  --color-line: rgb(20 20 26 / 0.14);
+
+  --radius-ui: 8px;
+}
+
+html.dark {
+  color-scheme: dark;
+
+  --color-ink: #0e0e11;
+  --color-ink-2: #16161c;
+  --color-surface: #1a1a22;
+  --color-surface-2: #22222c;
+  --color-heavy: #f4f1ea;
+  --color-accent: #3da866;
+  --color-accent-dim: #2d8a4e;
+  --color-warm: #c9a962;
+  --color-cream: #f4f1ea;
+  --color-muted: #a39e92;
+  --color-line: rgb(244 241 234 / 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-ink text-cream font-body antialiased;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    color: var(--color-cream);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .text-gradient {
+    background: none;
+    color: var(--color-cream);
+    -webkit-background-clip: unset;
+    background-clip: unset;
+  }
+
+  .grain::after {
+    content: "";
+    pointer-events: none;
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  html.dark .grain::after {
+    opacity: 0.07;
+  }
+
+  .mesh-bg {
+    background: var(--color-ink);
+  }
+
+  .band-heavy {
+    background: var(--color-heavy);
+    color: var(--color-ink);
+  }
+
+  .kicker {
+    @apply border-l-4 border-accent pl-4 text-xs font-bold uppercase tracking-[0.2em] text-accent;
+  }
+
+  .card-heavy {
+    @apply border-2 border-heavy bg-surface shadow-[4px_4px_0_0_var(--color-heavy)];
+  }
+}

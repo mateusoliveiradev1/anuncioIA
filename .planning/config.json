@@ -1,0 +1,8 @@
+{
+  "project": "AnúncioIA",
+  "phase": 1,
+  "tdd": true,
+  "e2e": true,
+  "impeccable": true,
+  "seo": true
+}

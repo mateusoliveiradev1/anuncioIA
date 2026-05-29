@@ -1,0 +1,26 @@
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+playwright/.cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets — never commit real env files
+.env
+.env.*
+!.env.example
+
+# Vercel CLI local config
+.vercel
+
+# IDE / OS / keys
+.cursor/
+*.pem
+*.key
+*.p12
+
+# Legacy static site (Next.js app/ is canonical)
+site/

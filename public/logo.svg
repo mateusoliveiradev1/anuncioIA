@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" fill="none" role="img" aria-label="AnúncioIA">
+  <rect width="64" height="64" rx="16" fill="#0c0c12"/>
+  <path d="M18 44V20h8.2l7.8 14.5V20H42v24h-8.4L26 29.8V44H18z" fill="#F6F1E8"/>
+  <path d="M46 20h10v4.2h-6.2V30h5.2v4H49.8v9.8H46V20z" fill="#FF5533"/>
+  <rect x="14" y="48" width="36" height="3" rx="1.5" fill="#E8C547"/>
+  <text x="76" y="42" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#F6F1E8" letter-spacing="-0.02em">Anúncio</text>
+  <text x="198" y="42" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#FF5533" letter-spacing="-0.02em">IA</text>
+</svg>
